@@ -1,8 +1,47 @@
-### My design question is to ask if I can make the player feel dread with this prototype. Similar feelings include horror, unsettled.
+## My design question is to ask if I can make the player feel dread with this prototype. Similar feelings include horror, unsettled.
 
 
-**Notes**:
-- ...
+### **Notes**:
+
+_Playstyle_:
+- Some players wanted to explore the vastness of the sea, and space.
+- Most players wanted a direction, a purpose to what they were doing.
+- Some players tried moving very fast with the controls and zoomed off-screen into the space-void. 
+
+_Controls_: 
+- Everyone had to take a second to figure out the controls of the game, and maybe the game started too quickly. 
+  - Some people found the controls too difficult, which I could add more direction to what each letter did for the controls. 
+  - Some people liked the controls once they understood it, and were able to play with it and explore.
+  - Someone liked getting distracted with the controls and then realizing that something bad was happening.
+
+_Feelings toward the goal/gameplay_:
+- The pillar is very difficult to notice when the camera zoomed in that fast while the players were still figuring out the controls. A few people suggested giving them more time to understand the controls and see the goal before it transitioned.  
+  - Maybe give them a distance threshold to reach?
+- Some people felt confused by the cylinders, what their purpose was. They weren't sure if they had to avoid them or interact with them. Some of them understood after trying to interact with them that they weren't supposed to do anything. A lot of suggestions to make the cylinders buoys. 
+- Some people felt lost and didn't know what the end goal was. Someone suggested having a place we could physically go to. 
+- Someone said to add more of them or add items to be able to be picked up as a better navigation.
+- Many people were wondering if they had seen everything the game had to offer.
+- Not having enough things on screen made it confusing during the transition space to know if the player was really moving or not. 
+- A few people felt like the goal wasn't communicated very well.
+- Two people enjoyed making their own goals and enjoying the experience of figuring out what they can do while they played.
+
+_Feelings_:
+- Some people felt relaxed in the beginning, and anxious at the end. Felt anxious with the controls and the music and the visuals.
+- Some people felt a sense of helplessness when it transitioned. 
+- Some people still felt like the ending was very relaxing/peaceful in its own existential way. They liked the slow transition of the game. "It's poetic." Very dreamy and pretty.
+- Some people felt like something was going to chase them, or that something was going to happen to them.
+- Someone enjoyed having a false sense of security and getting distracted by the controls and suddenly realizing the slow change of the suspenseful transition.
+- Some people felt the suspense building as it transitioned.
+
+_Likes/Dislikes_:
+- A few people didn't like the controls, suggested to maybe put them back to WASD because it was too confusing, didn't make them feel like they could play the game and get the full experience.
+- A handful of people really liked the controls and liked playing with it.
+- Overall everyone really liked the music and the visuals.
+- Someone liked how the game slows you down during the transition.
+- Someone liked the controls because it fueled their feeling of anxiety and realized that was part of the experience.
+- Some liked going really fast with the controls.
+- Some liked the controls because it made sense once they got the hang of it.
+- A few people really liked the experience. 
 
 
 **Reflection on result of playtest**:
