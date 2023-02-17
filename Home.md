@@ -24,6 +24,7 @@ _Feelings toward the goal/gameplay_:
 - Not having enough things on screen made it confusing during the transition space to know if the player was really moving or not. 
 - A few people felt like the goal wasn't communicated very well.
 - Two people enjoyed making their own goals and enjoying the experience of figuring out what they can do while they played.
+- Someone suggested to have the ability to ward off the 'storm' in some way. 
 
 _Feelings_ (to answer the design question):
 - Some people felt confused the whole way through, wondering if they missed anything and confused by the controls.
