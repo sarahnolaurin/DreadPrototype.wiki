@@ -46,6 +46,6 @@ _Likes/Dislikes_:
 - A few people really liked the experience. 
 
 
-**Reflection on result of playtest**:
+### **Reflection on result of playtest**:
 
 - (What did you learn? If you were to continue working on the prototype, what changes would you make?)
