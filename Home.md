@@ -25,7 +25,7 @@ _Feelings toward the goal/gameplay_:
 - A few people felt like the goal wasn't communicated very well.
 - Two people enjoyed making their own goals and enjoying the experience of figuring out what they can do while they played.
 
-_Feelings_:
+_Feelings_ (to answer the design question):
 - Some people felt relaxed in the beginning, and anxious at the end. Felt anxious with the controls and the music and the visuals.
 - Some people felt a sense of helplessness when it transitioned. 
 - Some people still felt like the ending was very relaxing/peaceful in its own existential way. They liked the slow transition of the game. "It's poetic." Very dreamy and pretty.
