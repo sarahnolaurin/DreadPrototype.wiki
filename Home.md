@@ -1,4 +1,5 @@
-## My design question is to ask if I can make the player feel dread with this prototype. Similar feelings include horror, unsettled.
+## My design question is to ask if I can make the player feel dread with this prototype. Similar feelings include tension, suspense, unsettled.
+Dread is a feeling of suspense that does not fade away, in anticipation that something may happen in the future. 
 
 
 ### **Notes from 7 playtesters**:
@@ -48,4 +49,15 @@ _Likes/Dislikes_:
 
 ### **Reflection on result of playtest**:
 
-- (What did you learn? If you were to continue working on the prototype, what changes would you make?)
+_What did you learn?_
+- I learned that there were a few people that felt the way that I wanted them to, however, I was surprised by the reactions I didn't not anticipate. Such as serene and relaxed feelings, and feelings of anxiousness. 
+- The feelings of confusion are not surprising for a short prototype but helpful to guide me in the next potential iteration. 
+
+_If you were to continue working on the prototype, what changes would you make?_
+- Make the cylinders buoys, and have more of them so they are all viewable and discernable from the darkness part. 
+- The distance traversed by the player should measure when the entire dread process begins. After the first or second buoy, the process should start.
+- Have a lighthouse on an island as a destination, but make it seem like it's closer than it actually is. It should look like it's within arm's reach.
+- There would be a new mechanic of having a life bar and it can be refilled by getting to the next buoys to collect their light. 
+  - Then once you fill up your life, the buoy goes dark and you quickly have to get to the next one. The darkness eats up your life.
+  - The more time you spend in the dark, the more the player starts seeing/hearing unnerving things. Glitches will also start happening.
+  - The closeness of the camera would follow how much darkness has depleted the life bar.
