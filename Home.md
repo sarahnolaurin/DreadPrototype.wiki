@@ -10,7 +10,7 @@ _Playstyle_:
 
 _Controls_: 
 - Everyone had to take a second to figure out the controls of the game, and maybe the game started too quickly. 
-  - Some people found the controls too difficult, which I could add more direction to what each letter did for the controls. 
+  - Someone found the controls too difficult, which I could add more direction to what each letter did for the controls. 
   - Some people liked the controls once they understood it, and were able to play with it and explore.
   - Someone liked getting distracted with the controls and then realizing that something bad was happening.
 
@@ -36,7 +36,7 @@ _Feelings_ (to answer the design question):
 - Some people felt the suspense building as it transitioned.
 
 _Likes/Dislikes_:
-- A few people didn't like the controls, suggested to maybe put them back to WASD because it was too confusing, didn't make them feel like they could play the game and get the full experience.
+- One person didn't like the controls, suggested to maybe put them back to WASD because it was too confusing, didn't make them feel like they could play the game and get the full experience.
 - A handful of people really liked the controls and liked playing with it.
 - Overall everyone really liked the music and the visuals.
 - Someone liked how the game slows you down during the transition.
