@@ -61,3 +61,10 @@ _If you were to continue working on the prototype, what changes would you make?_
   - Then once you fill up your life, the buoy goes dark and you quickly have to get to the next one. The darkness eats up your life.
   - The more time you spend in the dark, the more the player starts seeing/hearing unnerving things. Glitches will also start happening.
   - The closeness of the camera would follow how much darkness has depleted the life bar.
+
+
+## Iterative Prototype 1
+
+### Thought process for this week:
+
+### My design question 
