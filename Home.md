@@ -66,5 +66,10 @@ _If you were to continue working on the prototype, what changes would you make?_
 ## Iterative Prototype 1
 
 ### Thought process for this week:
+From the comments I received, I certainly needed to improve how quickly the game started with a non-habitual control scheme. So I've set a condition where the player needs to traverse a certain distance in order to cause the darkness to start.
 
-### My design question 
+Concerning the more slow and calm feelings, I've made the change to give agency to the player in how to avoid the darkness for themselves instead of letting themselves be taken by the current. The buoys provide life back, so it's in the player's hands to avoid the darkness. 
+
+In addition to having a trail of objects to follow (buoys), I've also added a more perceivable goal to the overall experience, a lighthouse.
+
+### My design question is still whether I can make the player feel sense of dread. 
