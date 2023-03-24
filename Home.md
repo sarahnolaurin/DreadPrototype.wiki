@@ -78,3 +78,35 @@ Some things I didn't get around to doing that would make this iteration better:
 - Adding a swift animation that clears the sky once the player reaches the lighthouse
 
 ### My design question is still whether I can make the player feel a sense of dread or related feelings. 
+
+### **Notes from 7 playtesters**:
+
+_Controls:_
+- People were able to enjoy the game better with the unconventional controls after giving them more time to figure it out. 
+- The character unfortunately is able to go very fast, which quite a few players were able to abuse and speed through the game, removing the feeling of dread. 
+- A few playtesters mentioned how the controls could feel a little more smooth, like paddling through actual water would let the boat glide a bit more, rather than this stiff motion. The physics of the controls are definitely something that I have more trouble with. 
+- The lack of friction in the second phase was liked by those who played the previous version of the game.
+
+_Did playtesters feel a sense of dread or related feelings?_
+- Nearly all of the players really felt the tension with this new iteration, despite the speed the character can go. However, they all pretty much agreed that there is more that can be done to make sure the game feels fully fleshed out.
+
+_Exploration Ideas:_
+- Maybe there's floating messages with places to explore.
+- Maybe there's places that you see on your way 
+
+_Likes/Dislikes/Suggestions_
+- Someone liked the idea of subverting expectations, and having the lighthouse go dark is one way of doing it. Some more expectations include:
+   - Once the player reaches the lighthouse, the sky clears with the light pouring through.
+   - Once the player reaches the lighthouse, they get spawned to a new area, like underwater or something.
+- The music for the second part doesn't seem to kick in early enough
+- The buoys lights need to shut off once the player passes through one of them.
+- Reduce the max speed or add some friction, less friction than the one used in the previous version.
+- Slow down the shift between the buoys, let the player experience more of the darkness and get tense as they try to get to the next buoy.
+
+_What did you learn? What changes would you make?_
+- I learned that the buoys were a step in the right direction.
+- I'm definitely going to try to tweak the controls a little more according to the people's responses. 
+- I'm also going to space out the buoys to allow the darkness to seep in.
+
+## Iterative Prototype 2
+### Thought process for this week:
