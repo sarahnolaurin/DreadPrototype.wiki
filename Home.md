@@ -72,7 +72,8 @@ Concerning the more slow and calm feelings, I've made the change to give agency 
 
 In addition to having a trail of objects to follow (buoys), I've also added a more perceivable goal to the overall experience, a lighthouse.
 
-Some things I didn't get around to doing that would make this iteration better: - Making the buoys float up and down 
+Some things I didn't get around to doing that would make this iteration better: 
+- Making the buoys float up and down 
 - Move the lighthouse further away as the player progressively approaches it 
 - Adding a swift animation that clears the sky once the player reaches the lighthouse
 
