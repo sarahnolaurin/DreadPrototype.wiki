@@ -76,4 +76,4 @@ Some things I didn't get around to doing that would make this iteration better: 
 - Move the lighthouse further away as the player progressively approaches it 
 - Adding a swift animation that clears the sky once the player reaches the lighthouse
 
-### My design question is still whether I can make the player feel sense of dread. 
+### My design question is still whether I can make the player feel a sense of dread or related feelings. 
