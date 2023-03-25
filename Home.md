@@ -98,10 +98,12 @@ _Likes/Dislikes/Suggestions_
 - Someone liked the idea of subverting expectations, and having the lighthouse go dark is one way of doing it. Some more expectations include:
    - Once the player reaches the lighthouse, the sky clears with the light pouring through.
    - Once the player reaches the lighthouse, they get spawned to a new area, like underwater or something.
+   - Some exploration elements
 - The music for the second part doesn't seem to kick in early enough
 - The buoys lights need to shut off once the player passes through one of them.
 - Reduce the max speed or add some friction, less friction than the one used in the previous version.
 - Slow down the shift between the buoys, let the player experience more of the darkness and get tense as they try to get to the next buoy.
+- Some people agreed with my suggestion to maybe make the lighthouse move further away as you approached it.
 
 _What did you learn? What changes would you make?_
 - I learned that the buoys were a step in the right direction.
@@ -110,3 +112,6 @@ _What did you learn? What changes would you make?_
 
 ## Iterative Prototype 2
 ### Thought process for this week:
+Taking some of the suggestions from the playtests, I've successfully capped the max speed and added more distance between the buoys to add more time for the dread to settle in. In addition, the lighthouse will be moving away from the player as they approach it, making it unreachable. I've also added more buoys that people can further explore, but unfortunately without anything to see yet.
+
+For the third iteration, I will be considering adding more places of interest to contribute to the feeling of dread.
