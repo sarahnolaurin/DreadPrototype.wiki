@@ -116,4 +116,8 @@ Taking some of the suggestions from the playtests, I've successfully capped the 
 
 For the third iteration, I will be considering adding more places of interest to contribute to the feeling of dread.
 
-### My design question for this week is if making the goal unreachable creates a sense of dread. And if the current buoy spacing works for creating dread.
+### My design question for this week is if making the goal unreachable works with my main objective. 
+#### Some sub questions include: 
+- Is the spacing for the buoys and the darkness speed too fast? 
+- Would [this Spider](https://assetstore.unity.com/packages/3d/characters/creatures/mimic-prototype-245997) be a welcome addition to the game? In what ways? (Was not in the prototype but asked separately during playtests)
+- 
