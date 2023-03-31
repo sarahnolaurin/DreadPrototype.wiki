@@ -115,3 +115,5 @@ _What did you learn? What changes would you make?_
 Taking some of the suggestions from the playtests, I've successfully capped the max speed and added more distance between the buoys to add more time for the dread to settle in. In addition, the lighthouse will be moving away from the player as they approach it, making it unreachable. I've also added more buoys that people can further explore, but unfortunately without anything to see yet.
 
 For the third iteration, I will be considering adding more places of interest to contribute to the feeling of dread.
+
+### My design question for this week is if making the goal unreachable creates a sense of dread. 
