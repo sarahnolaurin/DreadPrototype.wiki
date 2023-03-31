@@ -116,4 +116,4 @@ Taking some of the suggestions from the playtests, I've successfully capped the 
 
 For the third iteration, I will be considering adding more places of interest to contribute to the feeling of dread.
 
-### My design question for this week is if making the goal unreachable creates a sense of dread. 
+### My design question for this week is if making the goal unreachable creates a sense of dread. And if the current buoy spacing works for creating dread.
