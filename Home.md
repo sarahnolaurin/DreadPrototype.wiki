@@ -119,5 +119,5 @@ For the third iteration, I will be considering adding more places of interest to
 ### My design question for this week is if making the goal unreachable works with my main objective. 
 #### Some sub questions include: 
 - Is the spacing for the buoys and the darkness speed too fast? 
-  - Would you benefit from having a lamp yourself that you could fuel up with? (a question that came up during playtesting)
+  - Would you benefit from having a lamp yourself that you could crank up with fuel from the buoys while staying immobile? (a question that came up during playtesting)
 - Would [this Spider](https://assetstore.unity.com/packages/3d/characters/creatures/mimic-prototype-245997) be a welcome addition to the game? In what ways? (Was not in the prototype but asked separately during playtests)
