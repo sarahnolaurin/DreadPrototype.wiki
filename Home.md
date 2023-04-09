@@ -121,3 +121,40 @@ For the third iteration, I will be considering adding more places of interest to
 - Is the spacing for the buoys and the darkness speed too fast? 
   - Would you benefit from having a lamp yourself that you could crank up with fuel from the buoys while staying immobile? (a question that came up during playtesting)
 - Would [this Spider](https://assetstore.unity.com/packages/3d/characters/creatures/mimic-prototype-245997) be a welcome addition to the game? In what ways? (Was not in the prototype but asked separately during playtests)
+
+### **Notes from 8 playtesters**:
+
+There is much work needed to make this game more polished. It's been difficult to get as much as I wanted to completed.
+
+_Would players like the idea of seeing that the goal unreachable in relation to the game's objective?_
+- Only one person said that you should never reach it. 
+- The overall consensus is that even if it is unreachable for a certain amount of time, players would like reach the goal at some point.
+
+_Is the spacing for the buoys and the darkness speed too fast?_
+- This was something I had to intuitively evaluate as people were playing. Some felt really anxious and scared from the speed at which the darkness was emerging. Some felt scared but then confused in terms of what the goal was. 
+
+_Would the playtesters benefit from having a lamp yourself that you could crank up with fuel from the buoys while staying immobile?_
+- Overwhelmingly yes, most people would really like having a lamp themselves and being able to explore and refuel from buoys scattered across the sea. 
+
+_Suggestions/Things to Fix/Improve:_
+- I noticed that some players were having trouble rotating the camera and would definitely benefit from locking the Cursor to the screen now that I know how to do it. 
+- I've made people restart the game several times and having a restart button would be immensely helpful
+- Along with that I definitely need a menu
+- Some people never quite use the "A" and "D" keys, making me wonder if having the other mechanic with the lamp to crank up would be useful.
+- Sometimes the lighthouse is inside the water.
+- The game would definitely benefit from having more landmarks, especially if the lighthouse is moving. It would also be highly beneficial for exploring if I am going in that direction
+- The lighthouse would accidently move forward if the player turned around themselves, breaking the mechanic of the game that I was trying to test.
+- I would benefit from a better "crash" happening when the darkness ending happens. The complete darkness is a little too mellow for most playtesters.
+- I should be deleting the lights and not the buoys, they help the players navigate the space.
+- The "spider" mentioned earlier was greatly liked by the people I asked, some mentioned to have them around your peripheral vision during the darkness phase, some said to have them running at you, and some said to have it plain out in the open to know what you're running away from. 
+- Some players thought that they would be able to enter the lighthouse if they got to it, so maybe I could replace it with some an open space with some docks where the player can spawn on it to explore the area. I will need to think about this idea more.
+
+_What did you learn? What changes would you make?_
+- I've learned a lot from all the suggestions in the list above. Bringing more questions even if I was unable to implement some of them was extremely helpful in determining what people would like to see moving forward. 
+- I will attempt to make all of the changes in the list of fixes above. 
+- I will test what is the best approach to implement the hand crank and the spider. 
+
+## Iterative Prototype 3
+### Thought process for this week:
+
+### My design question for this week is 
