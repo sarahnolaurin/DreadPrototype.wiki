@@ -131,7 +131,8 @@ _Would players like the idea of seeing that the goal unreachable in relation to 
 - The overall consensus is that even if it is unreachable for a certain amount of time, players would like reach the goal at some point.
 
 _Is the spacing for the buoys and the darkness speed too fast?_
-- This was something I had to intuitively evaluate as people were playing. Some felt really anxious and scared from the speed at which the darkness was emerging. Some felt scared but then confused in terms of what the goal was. 
+- This was something I had to intuitively evaluate as people were playing. Some felt really anxious and scared from the speed at which the darkness was emerging. It was definitely successful in achieving an experience with tension. 
+- Unfortunately because of an extremely slow dying ending, people became less anxious and confused as to what was going on when the darkness was everywhere and they couldn't see/reach any buoys anymore.
 
 _Would the playtesters benefit from having a lamp yourself that you could crank up with fuel from the buoys while staying immobile?_
 - Overwhelmingly yes, most people would really like having a lamp themselves and being able to explore and refuel from buoys scattered across the sea. 
@@ -148,13 +149,32 @@ _Suggestions/Things to Fix/Improve:_
 - I should be deleting the lights and not the buoys, they help the players navigate the space.
 - The "spider" mentioned earlier was greatly liked by the people I asked, some mentioned to have them around your peripheral vision during the darkness phase, some said to have them running at you, and some said to have it plain out in the open to know what you're running away from. 
 - Some players thought that they would be able to enter the lighthouse if they got to it, so maybe I could replace it with some an open space with some docks where the player can spawn on it to explore the area. I will need to think about this idea more.
+- Dying is taking too long, I need to fix it.
+- Try to have the lighthouse light pierce through. Although I didn't make much progress prior towards solving that.
+- Have the buoy lights shine brighter through the darkness so that we can try seeing them even when the darkness is very low. People often had a very hard time seeing the buoys because of the camera because the camera came too close and the buoys were out of frame, and they couldn't see any lights. So in addition, the camera should be capped earlier and have a cooldown until the darkness consumes the player. 
+- Change the quit to going back to the menu
+
 
 _What did you learn? What changes would you make?_
-- I've learned a lot from all the suggestions in the list above. Bringing more questions even if I was unable to implement some of them was extremely helpful in determining what people would like to see moving forward. 
+- I've learned a lot from all the suggestions in the list above. Bringing more questions even if I was unable to implement some of them was extremely helpful in determining what people would like to see moving forward.
+- I've learned that the speed at which the darkness comes in is a pretty good one, and all I need is some more polish. 
 - I will attempt to make all of the changes in the list of fixes above. 
 - I will test what is the best approach to implement the hand crank and the spider. 
 
 ## Iterative Prototype 3
 ### Thought process for this week:
+
+I've decided to create the handcrank lamp mechanism to create more tension with the player since people liked the idea. They will repetitively press spacebar or the mouse to crank up more light. Additionally, the crank will break if they press it or use it for too long and the player will need to find shipping crates in the ocean or shipping boxes. The player will crash into the box in order to get a crank.
+
+Deleted the lights instead of the buoys like people mentioned.
+
+Removed the on screen controls and replaced them with instructions in the menu right before they play.
+
+I ended up removing the lighthouse being unreachable script as it is easier to simply place it farther from the player. This also fixes the lighthouse being inside the water. 
+
+I added a menu and a restart button since I noticed that players often needed one. 
+
+
+
 
 ### My design question for this week is 
