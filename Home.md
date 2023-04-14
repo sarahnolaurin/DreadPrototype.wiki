@@ -168,13 +168,15 @@ I've decided to create the handcrank lamp mechanism to create more tension with 
 
 Deleted the lights instead of the buoys like people mentioned.
 
-Removed the on screen controls and replaced them with instructions in the menu right before they play.
+Removed the on screen controls and replaced them with instructions in the menu right before they play. I also added a way to restart the game since players needed to use it a lot.
 
 I ended up removing the lighthouse being unreachable script as it is easier to simply place it farther from the player. This also fixes the lighthouse being inside the water. 
 
-I added a menu and a restart button since I noticed that players often needed one. 
+I added a menu and a restart button since I noticed that players often needed the restart button. 
+
+Reduced the fog and the camera speed since players had a hard time seeing them when the game was close to ending. 
 
 
+### My design question for this week is does giving a limited resource such as a hand cranked lamp make players even more scared as a result? 
 
-
-### My design question for this week is 
+A sub question would be how well do the spiders do in making the player feel tense and anxious? 
