@@ -174,9 +174,13 @@ I ended up removing the lighthouse being unreachable script as it is easier to s
 
 I reduced the fog and the camera speed since players had a hard time seeing them when the game was close to ending. 
 
+I added a transparent collider trigger as a visual trigger that the player can interact with the buoys and the crates.
+
 Some things I wish I had more time to implement: 
-- Adding an outline to the buoys and the crates to show that they will react to the player. 
 - A more of a crash to both endings so that they are more impactful. 
+- A "life bar" on the UI to display how far the darkness is
+- Balancing the game some more
+- More feedback cues for the game as a whole
 
 
 ### My design question for this week is does giving a limited resource such as a hand cranked lamp make players even more scared as a result? 
