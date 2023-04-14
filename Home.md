@@ -166,15 +166,17 @@ _What did you learn? What changes would you make?_
 
 I've decided to create the handcrank lamp mechanism to create more tension with the player since people liked the idea. They will repetitively press spacebar or the mouse to crank up more light. Additionally, the crank will break if they press it or use it for too long and the player will need to find shipping crates in the ocean or shipping boxes. The player will crash into the box in order to get a crank.
 
-Deleted the lights instead of the buoys like people mentioned.
+I deleted the lights instead of the buoys like people mentioned.
 
-Removed the on screen controls and replaced them with instructions in the menu right before they play. I also added a way to restart the game since players needed to use it a lot.
+I removed the on screen controls and replaced them with instructions in the menu right before they play. I also added a way to restart the game since players needed to use it a lot.
 
 I ended up removing the lighthouse being unreachable script as it is easier to simply place it farther from the player. This also fixes the lighthouse being inside the water. 
 
-I added a menu and a restart button since I noticed that players often needed the restart button. 
+I reduced the fog and the camera speed since players had a hard time seeing them when the game was close to ending. 
 
-Reduced the fog and the camera speed since players had a hard time seeing them when the game was close to ending. 
+Some things I wish I had more time to implement: 
+- Adding an outline to the buoys and the crates to show that they will react to the player. 
+- A more of a crash to both endings so that they are more impactful. 
 
 
 ### My design question for this week is does giving a limited resource such as a hand cranked lamp make players even more scared as a result? 
