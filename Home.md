@@ -211,5 +211,7 @@ _What did you learn? What changes would you make?_
 - I definitely need more explanations and feedback cues for the overall game. I haven't been able to complete these on time but it would certainly help the game stand on its own.
 - People seem to be using the crank really slowly, something I did not expect. I can tweak the crank to be a little more powerful towards this behavior.
 - I will definitely be making the changes to improve the crank and the balancing around using it and how far the player is from the lighthouse.
+- The hand crank was kind of successful, there are still missing elements from the balancing and the rest of the game to make it more successful.
+- The spider was mostly successful, and I will try to make it more prevalent with the darkness appearing even more slowly or in another way.
 
 
