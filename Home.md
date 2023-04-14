@@ -186,3 +186,30 @@ Some things I wish I had more time to implement:
 ### My design question for this week is does giving a limited resource such as a hand cranked lamp make players even more scared as a result? 
 
 A sub question would be how well do the spiders do in making the player feel tense and anxious? 
+
+### Notes from 6 playtesters:
+
+_Did players feel more scared or less safe as a result of having a lamp that can break?_
+- Having the lamp made players feel more safe, but then they nearly all felt less safe when the lamp broke. One or two people did not feel like the stakes were that high, therefore not really helping the lamp make them feel safe.
+
+_Did players feel like the spiders added to the feeling of tension and anxiousness?_
+- The spiders did help scare a few people. Some others completely missed it because the rendering was way too dark too quickly.
+- Someone mentioned how it didn't feel scary because it kept de-spawning when they had more light and therefore overall we couldn't properly see their silhouette. They mentioned how we should maybe be able to see them when we have more light to not miss it. 
+
+_Likes/Dislikes/Suggestions_
+- There were multiple bugs that impacted the playthrough, so fixing them before the final presentation would be ideal.
+   - Visual Cues not working as intended
+   - The overall rendering not showing as it was before.
+   - The lighthouse not triggering the final ending.
+- Add a light source, like a flare or a glow, to the crates to be able to see them as a last ditch effort.
+- The crank breaking sound should have a more distinct sound cue, like glass shattering.
+- The crank could be emphasized some more if the player was forced to use it by adding more distance between the starting point and the lighthouse. Some players were able to bolt to the lighthouse, despite me reducing the top speed, without ever using the crank. 
+- There should be more crates closer to the lighthouse and less so at the beginning because they serve no use since the player has more light at the start, making them look like decorations.
+
+
+_What did you learn? What changes would you make?_
+- I definitely need more explanations and feedback cues for the overall game. I haven't been able to complete these on time but it would certainly help the game stand on its own.
+- People seem to be using the crank really slowly, something I did not expect. I can tweak the crank to be a little more powerful towards this behavior.
+- I will definitely be making the changes to improve the crank and the balancing around using it and how far the player is from the lighthouse.
+
+
