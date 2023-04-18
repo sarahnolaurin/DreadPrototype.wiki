@@ -201,7 +201,7 @@ _Likes/Dislikes/Suggestions_
    - Visual Cues not working as intended
    - The overall rendering not showing as it was before.
    - The lighthouse not triggering the final ending.
-- Add a light source, like a flare or a glow, to the crates to be able to see them as a last ditch effort.
+- Add a light source, like a flare or a glow, to the crates to be able to see them in the darkness as a last ditch effort.
 - The crank breaking sound should have a more distinct sound cue, like glass shattering.
 - The crank could be emphasized some more if the player was forced to use it by adding more distance between the starting point and the lighthouse. Some players were able to bolt to the lighthouse, despite me reducing the top speed, without ever using the crank. 
 - There should be more crates closer to the lighthouse and less so at the beginning because they serve no use since the player has more light at the start, making them look like decorations.
@@ -215,3 +215,7 @@ _What did you learn? What changes would you make?_
 - The spider was mostly successful, and I will try to make it more prevalent with the darkness appearing even more slowly or in another way.
 
 
+### Final Presentations:
+I was able to have a decent prototype with the balancing improved and bugs fixed. I've also improved the player controller based on the comments to make the movement glade more. 
+
+Unfortunately, making a web build of the project has reduced the player movement's rotation, preventing the game to be played correctly. 
