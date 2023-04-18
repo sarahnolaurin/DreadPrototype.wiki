@@ -215,7 +215,7 @@ _What did you learn? What changes would you make?_
 - The spider was mostly successful, and I will try to make it more prevalent with the darkness appearing even more slowly or in another way.
 
 
-### Final Presentations:
+## Final Presentations:
 I was able to have a decent prototype with the balancing improved and bugs fixed. I've also improved the player controller based on the comments to make the movement glade more. 
 
-Unfortunately, making a web build of the project has reduced the player movement's rotation, preventing the game to be played correctly. 
+Unfortunately, making a web build of the project has reduced the player movement's rotation, preventing the game to be played correctly. I wonder if it's because of how I use deltaTime to count the rotation duration.
