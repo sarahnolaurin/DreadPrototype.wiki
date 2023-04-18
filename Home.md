@@ -218,4 +218,7 @@ _What did you learn? What changes would you make?_
 ## Final Presentations:
 I was able to have a decent prototype with the balancing improved and bugs fixed. I've also improved the player controller based on the comments to make the movement glade more. 
 
+Some things that I would like to add (will add more over time):
+- maybe have a lifebar on the UI for clarity
+
 Unfortunately, making a web build of the project has reduced the player movement's rotation, preventing the game to be played correctly. I wonder if it's because of how I use deltaTime to count the rotation duration.
